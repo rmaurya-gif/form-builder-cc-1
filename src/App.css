@@ -1,0 +1,4 @@
+/* App-level resets — layout handled by Tailwind */
+#root {
+  height: 100%;
+}
